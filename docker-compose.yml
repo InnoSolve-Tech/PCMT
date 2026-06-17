@@ -100,14 +100,19 @@ services:
 volumes:
   mysqldata:
     driver: local
+    name: pcmt_mysqldata
   esdata:
     driver: local
+    name: pcmt_esdata
   pim:
     driver: local
+    name: pcmt_pim
   file_storage:
     driver: local
+    name: pcmt_file_storage
   uploads:
     driver: local
+    name: pcmt_uploads
 
 secrets:
   akeneo_parameters:
